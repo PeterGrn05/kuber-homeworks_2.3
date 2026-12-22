@@ -119,6 +119,8 @@ openssl x509 -req -in developer.csr -CA {CA серт вашего кластер
 
 ![alt text](screenshots/image6.png)
 
+![alt text](screenshots/image6-5.png)
+
 ![alt text](screenshots/image7.png)
 
 
